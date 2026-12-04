@@ -1,0 +1,20 @@
+{
+  "name": "imap_tools",
+  "package": "imap-tools",
+  "version": "1.0.0",
+  "title": "مكتبة imap_tools — مكتبة imap_tools للغة APL للغة APL",
+  "description": "مكتبة imap_tools للغة APL. كلمات عربية للغة APL تلف حزمة imap_tools.",
+  "entry": "imap_tools_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "imap-tools"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "imap_tools"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-imap_tools"
+}
